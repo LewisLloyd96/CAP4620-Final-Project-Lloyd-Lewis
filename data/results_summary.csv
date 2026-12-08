@@ -1,0 +1,2 @@
+project,model,max_depth,cv_roc_auc_mean,cv_roc_auc_std,test_accuracy,test_balanced_accuracy,test_macro_f1,test_roc_auc
+12,Gradient boosting,1,0.7766772486772486,0.022457669308741098,0.756,0.6504761904761904,0.6636449855532764,0.7875047619047618
