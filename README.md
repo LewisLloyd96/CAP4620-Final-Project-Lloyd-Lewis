@@ -78,6 +78,11 @@ The fairness analysis focused on comparing rejection rates for good applicants i
 
 With more time on NRP, I would test class weighting to improve bad-risk recall while monitoring ROC AUC and classification cost. I would also test additional models, explore more hyperparameter settings, use a larger and more recent dataset, and examine additional fairness measures. These steps could help me develop a more reliable credit risk model and better understand how its decisions affect different applicants.
 
+## Final Presentation
+
+- [Presentation Slides](presentation/German_Credit_Risk_Presentation.pptx)
+- [Presentation Recording](presentation/Final_Project_Presentation.mp4)
+
 ## How to reproduce
 
 Open `Project_12_german_credit_risk.ipynb` on NRP JupyterHub and run all cells (Kernel → Restart & Run All).
