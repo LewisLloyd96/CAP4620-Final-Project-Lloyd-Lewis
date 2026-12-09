@@ -81,7 +81,7 @@ With more time on NRP, I would test class weighting to improve bad-risk recall w
 ## Final Presentation
 
 - [Presentation Slides](Presentation/German_Credit_Risk_Final_Presentation_Revised.pptx)
-- [Presentation Recording](Presentation/Final Project Presentation.mp4)
+- [Presentation Recording](presentation/Final_Project_Presentation.mp4)
 
 ## How to reproduce
 
